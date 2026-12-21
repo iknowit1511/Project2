@@ -53,73 +53,20 @@
           <button
             type="button"
             class="icon-btn header__action--desktop"
-            aria-label="Chọn ngôn ngữ"
+            aria-label="Ngôn ngữ"
           >
-            <svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
-            >
-              <circle
-                cx="12"
-                cy="12"
-                r="9"
-                stroke="currentColor"
-                stroke-width="1.6"
-              />
-              <path
-                d="M3 12h18M12 3c2.5 2.7 4 5.8 4 9s-1.5 6.3-4 9c-2.5-2.7-4-5.8-4-9s1.5-6.3 4-9z"
-                stroke="currentColor"
-                stroke-width="1.6"
-              />
-            </svg>
+            <span class="svg-icon svg-icon--globe" aria-hidden="true"></span>
           </button>
 
           <button type="button" class="icon-btn" aria-label="Tìm kiếm">
-            <svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
-            >
-              <circle
-                cx="11"
-                cy="11"
-                r="7"
-                stroke="currentColor"
-                stroke-width="1.6"
-              />
-              <path
-                d="M20 20l-4-4"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-              />
-            </svg>
+            <span class="svg-icon svg-icon--search" aria-hidden="true"></span>
           </button>
 
-          <a href="#tai-khoan" class="header__account header__action--desktop">
-            <svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
-            >
-              <circle
-                cx="12"
-                cy="8"
-                r="4"
-                stroke="currentColor"
-                stroke-width="1.6"
-              />
-              <path
-                d="M4.5 20c1.4-3.5 4.2-5 7.5-5s6.1 1.5 7.5 5"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-              />
-            </svg>
+          <a
+            href="./index.html#tai-khoan"
+            class="header__account header__action--desktop"
+          >
+            <span class="svg-icon svg-icon--user" aria-hidden="true"></span>
             <span>Tài khoản</span>
           </a>
 
@@ -128,69 +75,28 @@
             class="icon-btn header__action--desktop"
             aria-label="Yêu thích"
           >
-            <svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M12 20s-7.5-4.4-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3c0 5.6-7.5 10-7.5 10z"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linejoin="round"
-              />
-            </svg>
+            <span class="svg-icon svg-icon--heart" aria-hidden="true"></span>
           </button>
 
-          <a
-            href="#gio-hang"
+          <button
+            type="button"
             class="icon-btn icon-btn--cart"
-            aria-label="Giỏ hàng (1 sản phẩm)"
+            aria-label="Giỏ hàng"
           >
-            <svg
-              class="icon icon-btn__layer"
-              viewBox="0 0 24 24"
-              fill="none"
+            <span
+              class="svg-icon svg-icon--bag icon-btn__layer"
               aria-hidden="true"
-            >
-              <path
-                d="M5 9h14l1 11H4L5 9z"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linejoin="round"
-              />
-              <path
-                d="M9 9V7a3 3 0 0 1 6 0v2"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-              />
-            </svg>
-            <span class="cart-badge icon-btn__layer">1</span>
-          </a>
-
+            ></span>
+            <span class="cart-badge icon-btn__layer" id="cartCount">1</span>
+          </button>
           <button
             type="button"
             class="icon-btn header__toggle"
             id="menuToggle"
             aria-label="Mở menu"
             aria-expanded="false"
-            aria-controls="mobileDrawer"
           >
-            <svg
-              class="icon"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M4 7h16M4 12h16M4 17h16"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-              />
-            </svg>
+            <span class="svg-icon svg-icon--menu" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -2813,7 +2719,7 @@
 
     <!-- ==================== FOOTER ==================== -->
     <footer class="footer">
-      <div class="footer__top">
+      <div class="footer__top fix-section">
         <div class="footer__head">
           <a
             href="#top"

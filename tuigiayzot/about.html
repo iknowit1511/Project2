@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giới thiệu — ZOT Design &amp; Printing</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- ==================== HEADER (Dùng chung trang chủ) ==================== -->
+    <header class="header" id="siteHeader">
+      <div class="header__inner">
+        <a
+          href="./index.html"
+          class="header__logo"
+          aria-label="ZOT Design & Printing"
+        >
+          <img
+            src="./assets/images/logo-zot.png"
+            alt="ZOT Design & Printing"
+            class="header__logo-img"
+            onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+          />
+        </a>
+
+        <nav class="header__nav" aria-label="Menu chính">
+          <ul class="header__menu">
+            <li>
+              <a href="./index.html#san-pham" class="header__menu-link">
+                Sản phẩm
+                <svg
+                  class="icon icon--chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 9l6 6 6-6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="./index.html#blog" class="header__menu-link">Blog</a>
+            </li>
+            <li><a href="#footer" class="header__menu-link">Liên hệ</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <button
+            type="button"
+            class="icon-btn header__action--desktop"
+            aria-label="Ngôn ngữ"
+          >
+            <span class="svg-icon svg-icon--globe" aria-hidden="true"></span>
+          </button>
+
+          <button type="button" class="icon-btn" aria-label="Tìm kiếm">
+            <span class="svg-icon svg-icon--search" aria-hidden="true"></span>
+          </button>
+
+          <a
+            href="./index.html#tai-khoan"
+            class="header__account header__action--desktop"
+          >
+            <span class="svg-icon svg-icon--user" aria-hidden="true"></span>
+            <span>Tài khoản</span>
+          </a>
+
+          <button
+            type="button"
+            class="icon-btn header__action--desktop"
+            aria-label="Yêu thích"
+          >
+            <span class="svg-icon svg-icon--heart" aria-hidden="true"></span>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn icon-btn--cart"
+            aria-label="Giỏ hàng"
+          >
+            <span
+              class="svg-icon svg-icon--bag icon-btn__layer"
+              aria-hidden="true"
+            ></span>
+            <span class="cart-badge icon-btn__layer" id="cartCount">1</span>
+          </button>
+          <button
+            type="button"
+            class="icon-btn header__toggle"
+            id="menuToggle"
+            aria-label="Mở menu"
+            aria-expanded="false"
+          >
+            <span class="svg-icon svg-icon--menu" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="header__drawer" id="mobileDrawer">
+        <a href="./index.html#san-pham" class="header__drawer-link">Sản phẩm</a>
+        <a href="./index.html#blog" class="header__drawer-link">Blog</a>
+        <a href="#footer" class="header__drawer-link">Liên hệ</a>
+        <div class="header__drawer-divider"></div>
+        <a href="./index.html#tai-khoan" class="header__drawer-link"
+          >Tài khoản</a
+        >
+        <a href="./index.html#yeu-thich" class="header__drawer-link"
+          >Yêu thích</a
+        >
+      </div>
+    </header>
+
+    <main>
+      <!-- ==================== 1. ABOUT HERO ==================== -->
+      <section class="about-hero" aria-label="Giới thiệu doanh nghiệp">
+        <div class="about-hero__card">
+          <div class="about-hero__content">
+            <p class="about-hero__eyebrow">
+              <span class="about-hero__dot"></span>
+              Giới Thiệu Doanh Nghiệp
+            </p>
+            <h1 class="about-hero__title">
+              Giải Pháp Thiết Kế &amp;<br />
+              Nhận Diện Thương Hiệu
+            </h1>
+            <p class="about-hero__desc">
+              Túi Giấy ZOT Hoạt Động Trong Lĩnh Vực Thiết Kế, In Ấn Và Gia Công
+              Các Sản Phẩm Giấy, Bao Bì Và Ấn Phẩm Quảng Bá Thương Hiệu.
+            </p>
+            <a href="./index.html#san-pham" class="about-hero__cta">
+              Khám phá sản phẩm
+              <svg
+                class="icon icon--arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 12h14M13 6l6 6-6 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <div class="about-hero__visual">
+            <img
+              src="./assets/images/about/about-hero-emblem.png"
+              alt="Biểu tượng ZOT"
+              class="about-hero__emblem"
+              onerror="this.style.display='none';"
+            />
+          </div>
+        </div>
+
+        <!-- Thanh neo chuyển nhanh ở đáy Hero (Grid stacking, 0 position: absolute) -->
+        <nav class="about-tabs" aria-label="Mục giới thiệu">
+          <a href="#cau-chuyen" class="about-tabs__link is-active"
+            >Giới Thiệu Doanh Nghiệp</a
+          >
+          <span class="about-tabs__sep" aria-hidden="true"></span>
+          <a href="#linh-vuc" class="about-tabs__link">Lĩnh Vực Hoạt Động</a>
+          <span class="about-tabs__sep" aria-hidden="true"></span>
+          <a href="#doi-tac" class="about-tabs__link"
+            >Đối Tác &amp; Khách Hàng</a
+          >
+        </nav>
+      </section>
+
+      <!-- ==================== 2. CÂU CHUYỆN CỦA CHÚNG TÔI ==================== -->
+      <section class="section" id="cau-chuyen">
+        <div class="story__grid">
+          <div class="story__text">
+            <p class="section__eyebrow">CÂU CHUYỆN CỦA CHÚNG TÔI</p>
+            <h2 class="section__title">ZOT DESIGN PRINTING</h2>
+
+            <div class="story__quote-row">
+              <span class="story__quote-mark" aria-hidden="true">“</span>
+              <div class="story__paragraphs">
+                <p>
+                  Túi Giấy ZOT hoạt động trong lĩnh vực thiết kế, in ấn và gia
+                  công các sản phẩm giấy, bao bì và ấn phẩm quảng bá thương
+                  hiệu.
+                </p>
+                <p>
+                  Chúng tôi cung cấp giải pháp từ tư vấn ý tưởng, thiết kế, lựa
+                  chọn vật liệu đến in ấn và hoàn thiện thành phẩm, giúp khách
+                  hàng tối ưu quy trình triển khai và duy trì sự đồng bộ trong
+                  hình ảnh thương hiệu.
+                </p>
+                <p>
+                  Với định hướng lấy chất lượng sản phẩm, sự tận tâm và hiệu quả
+                  hợp tác làm trọng tâm, Túi Giấy ZOT luôn hướng đến việc đáp
+                  ứng các yêu cầu riêng về thiết kế, quy cách, số lượng và tiến
+                  độ của từng đơn hàng.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="story__media">
+            <img
+              src="./assets/images/about/about-story-box.png"
+              alt="Hộp quà và sản phẩm in ấn ZOT"
+              class="story__img"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+            />
+          </div>
+        </div>
+
+        <!-- Đoạn mở rộng kèm nút Xem thêm bài viết -->
+        <div class="story__expand" id="storyExpand">
+          <div class="story__expand-body" id="storyExpandBody">
+            <p>
+              Chúng tôi cung cấp giải pháp toàn diện từ khâu lên ý tưởng thiết
+              kế sáng tạo, chế bản kỹ thuật số đến gia công thành phẩm khép kín.
+              Sở hữu hệ thống máy in offset hiện đại, dây chuyền bế dán tự động
+              cùng đội ngũ nhân sự giàu kinh nghiệm, chúng tôi cam kết mang đến
+              những sản phẩm sắc nét, chuẩn màu, tối ưu chi phí và đúng tiến độ
+              cho mọi doanh nghiệp. Chúng tôi cung cấp giải pháp toàn diện từ
+              khâu lên ý tưởng thiết kế sáng tạo, chế bản kỹ thuật số đến gia
+              công thành phẩm khép kín. Sở hữu hệ thống máy in offset hiện đại,
+              dây chuyền bế dán tự động.
+            </p>
+          </div>
+          <div class="story__expand-fade" aria-hidden="true"></div>
+          <div class="story__expand-action">
+            <button
+              type="button"
+              class="btn-primary story__expand-btn"
+              id="storyExpandBtn"
+            >
+              Xem thêm bài viết
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 3. LĨNH VỰC HOẠT ĐỘNG ==================== -->
+      <section class="section" id="linh-vuc">
+        <div class="section__head section__head--left">
+          <p class="section__eyebrow">CÁC LĨNH VỰC HOẠT ĐỘNG</p>
+          <h2 class="section__title">LĨNH VỰC HOẠT ĐỘNG</h2>
+        </div>
+
+        <div class="field__grid">
+          <div class="field__media">
+            <img
+              src="./assets/images/about/about-field.png"
+              alt="In các sản phẩm theo quy cách"
+              class="field__img"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+            />
+          </div>
+
+          <div class="field__content">
+            <h3 class="field__title">
+              IN CÁC SẢN PHẨM THEO QUY CÁCH. CHẤT LIỆU VÀ SỐ LƯỢNG ĐƯỢC KHÁCH
+              HÀNG LỰA CHỌN.
+            </h3>
+            <p>
+              Tại Túi Giấy ZOT, mọi sản phẩm bao bì đều được cá nhân hóa hoàn
+              toàn theo nhu cầu riêng của từng doanh nghiệp.
+            </p>
+            <p>
+              Bạn toàn quyền lựa chọn kích thước chuẩn xác, chất liệu giấy đa
+              dạng (Kraft, Couche, Ivory, Mỹ thuật...) cùng số lượng linh hoạt
+              từ đơn hàng nhỏ đến sản xuất hàng loạt. Với công nghệ in hiện đại
+              và quy trình kiểm duyệt khắt khe, ZOT cam kết mang đến những chiếc
+              túi giấy sắc nét, bền đẹp, giúp nâng tầm giá trị thương hiệu của
+              bạn trên từng điểm chạm.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 4. ADN LÀM VIỆC TẠI ZOT ==================== -->
+      <section class="section dna fix-section" id="adn">
+        <div class="section__head section__head--left">
+          <p class="section__eyebrow section__eyebrow--light">
+            VĂN HOÁ DOANH NGHIỆP
+          </p>
+          <h2 class="section__title section__title--gold">
+            ADN LÀM VIỆC TẠI ZOT
+          </h2>
+        </div>
+
+        <div class="dna__grid">
+          <article class="dna-card">
+            <div class="dna-card__icon" aria-hidden="true">
+              <img
+                src="./assets/icons/speed.svg"
+                alt=""
+                class="dna-card__img"
+              />
+            </div>
+            <div class="dna-card__body">
+              <h3 class="dna-card__title">TỐC ĐỘ &amp; SÁNG TẠO</h3>
+              <p class="dna-card__desc">
+                Luôn đi đầu trong việc cập nhật xu hướng thiết kế mới, xử lý
+                công việc nhanh gọn, không ngại thử thách những ý tưởng đột phá.
+              </p>
+            </div>
+          </article>
+
+          <article class="dna-card dna-card--offset">
+            <div class="dna-card__icon" aria-hidden="true">
+              <img
+                src="./assets/icons/tantam.svg"
+                alt=""
+                class="dna-card__img"
+              />
+            </div>
+            <div class="dna-card__body">
+              <h3 class="dna-card__title">TẬN TÂM TỪNG CHI TIẾT</h3>
+              <p class="dna-card__desc">
+                Đặt trọn tâm huyết vào từng đường nét thiết kế, từng bản in mẫu
+                để sản phẩm đến tay khách hàng phải đạt độ hoàn hảo tuyệt đối.
+              </p>
+            </div>
+          </article>
+
+          <article class="dna-card">
+            <div class="dna-card__icon" aria-hidden="true">
+              <img
+                src="./assets/icons/tranglua.svg"
+                alt=""
+                class="dna-card__img"
+              />
+            </div>
+            <div class="dna-card__body">
+              <h3 class="dna-card__title">ĐỒNG LÒNG BỨT PHÁ</h3>
+              <p class="dna-card__desc">
+                Tinh thần đồng đội gắn kết chặt chẽ, cùng hỗ trợ nhau vượt mọi
+                deadline và chinh phục những cột mốc lớn.
+              </p>
+            </div>
+          </article>
+
+          <article class="dna-card dna-card--offset">
+            <div class="dna-card__icon" aria-hidden="true">
+              <img
+                src="./assets/icons/uytin.svg"
+                alt=""
+                class="dna-card__img"
+              />
+            </div>
+            <div class="dna-card__body">
+              <h3 class="dna-card__title">UY TÍN HÀNG ĐẦU</h3>
+              <p class="dna-card__desc">
+                Đã hứa là làm, đã nhận là hoàn thành xuất sắc – lấy sự hài lòng
+                của khách hàng làm thước đo thành công.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== 5. KHẨU HIỆU – BIỂU TƯỢNG ==================== -->
+      <section class="slogan" id="khau-hieu">
+        <div class="slogan__hero">
+          <div class="slogan__bg"></div>
+          <div class="slogan__content">
+            <h2 class="slogan__title">KHẨU HIỆU – BIỂU TƯỢNG</h2>
+            <p class="slogan__quote">
+              <span class="slogan__quote-mark" aria-hidden="true">“</span>
+              SÁNG TẠO TỪNG ĐƯỜNG NÉT<br />
+              VỮNG VÀNG MỌI SẮC MÀU
+            </p>
+          </div>
+        </div>
+
+        <div class="brand-sheet-wrap">
+          <div class="brand-sheet">
+            <div class="brand-sheet__logo">
+              <img
+                src="./assets/images/about/about-logo-grid.png"
+                alt="Hệ thống lưới biểu tượng ZOT Design & Printing"
+                class="brand-sheet__logo-img"
+                onerror="this.onerror=null; this.src='./assets/images/logo-zot.png';"
+              />
+            </div>
+
+            <div class="brand-sheet__specs">
+              <div class="brand-spec">
+                <h3 class="brand-spec__title">MÃ MÀU</h3>
+                <div class="color-swatches">
+                  <figure class="color-swatch">
+                    <div
+                      class="color-swatch__box color-swatch__box--navy"
+                    ></div>
+                    <figcaption>#183865</figcaption>
+                  </figure>
+                  <figure class="color-swatch">
+                    <div
+                      class="color-swatch__box color-swatch__box--gold"
+                    ></div>
+                    <figcaption>#FFCC4E</figcaption>
+                  </figure>
+                </div>
+              </div>
+
+              <div class="brand-spec">
+                <h3 class="brand-spec__title">TYPOGRAPHY</h3>
+                <div class="type-sample">
+                  <div class="type-sample__aa">Aa</div>
+                  <div class="type-sample__info">
+                    <span class="type-sample__badge">Nexa</span>
+                    <p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+                    <p>abcdefghijklmnopqrstuvwxyz</p>
+                    <p>0123456789</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="brand-meaning">
+              <h3 class="brand-spec__title">Ý NGHĨA LOGO</h3>
+              <p>
+                Biểu tượng thương hiệu Zot lấy ý tưởng tạo hình từ các khối hình
+                học không gian kết hợp cùng đường nét cắt gọt sắc sảo của dao bế
+                bao bì. Biểu tượng là sự cách điệu tinh tế của các chữ cái trong
+                tên thương hiệu, tượng trưng cho tư duy sáng tạo không giới hạn
+                và sự chuẩn xác tuyệt đối trong ngành in ấn.
+              </p>
+              <ul class="brand-meaning__list">
+                <li>
+                  - Z (Zot): Biểu tượng đại diện cho tên thương hiệu, thể hiện
+                  sự chuyển động linh hoạt, tốc độ và tinh thần luôn đổi mới.
+                </li>
+                <li>
+                  - O (Optimal): Đại diện cho sự tối ưu hóa trong thiết kế, mang
+                  lại giải pháp toàn diện và trọn gói từ ý tưởng đến thành phẩm.
+                </li>
+                <li>
+                  - T (Technology): Biểu tượng cho công nghệ in ấn hiện đại, hệ
+                  thống máy móc tiên tiến và chất lượng sắc nét trong từng sản
+                  phẩm.
+                </li>
+              </ul>
+
+              <p class="brand-meaning__sub">LOGO DEVELOPMENT</p>
+              <ul class="brand-meaning__list">
+                <li>
+                  - Giai đoạn 1 (Concept): Định hình phong cách thiết kế tối
+                  giản, hiện đại, mang tính nhận diện cao và dễ dàng ứng dụng
+                  trên mọi chất liệu bao bì.
+                </li>
+                <li>
+                  - Giai đoạn 2 (Grid System): Xây dựng trên hệ thống lưới tỉ lệ
+                  vàng, đảm bảo sự cân đối, hài hòa và chuẩn xác trên mọi ấn
+                  phẩm từ nhỏ đến lớn.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 6. QUY TRÌNH 7 BƯỚC ==================== -->
+      <section class="section fix-section" id="quy-trinh">
+        <div class="section__head section__head--left">
+          <p class="section__eyebrow">QUY TRÌNH LÀM VIỆC</p>
+          <h2 class="section__title">BẢY BƯỚC. TỪ YÊU CẦU ĐẾN TRIỂN KHAI</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__text">
+              <span class="timeline__num">01</span>
+              <h3 class="timeline__title">TIẾP NHẬN &amp; TƯ VẤN YÊU CẦU</h3>
+              <p class="timeline__desc">
+                Lắng nghe ý tưởng, nhu cầu đóng gói và ngân sách của khách hàng
+                để đề xuất chất liệu giấy, kích thước và quy cách gia công tối
+                ưu nhất.
+              </p>
+            </div>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__media">
+              <img
+                src="./assets/images/process/process-01.png"
+                alt="Tiếp nhận và tư vấn yêu cầu"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+              />
+            </div>
+          </li>
+
+          <li class="timeline__item timeline__item--reverse">
+            <div class="timeline__text">
+              <span class="timeline__num">02</span>
+              <h3 class="timeline__title">PHÁC THẢO &amp; THIẾT KẾ ĐỒ HỌA</h3>
+              <p class="timeline__desc">
+                Đội ngũ designer tiến hành lên sản vẽ phối cảnh 2D/3D, thiết kế
+                nhận diện thương hiệu và bố cục hình ảnh sao cho bắt mắt và
+                chuẩn kỹ thuật in.
+              </p>
+            </div>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__media">
+              <img
+                src="./assets/images/process/process-02.png"
+                alt="Phác thảo và thiết kế đồ họa"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+              />
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__text">
+              <span class="timeline__num">03</span>
+              <h3 class="timeline__title">DUYỆT MẪU &amp; CHỈNH SỬA</h3>
+              <p class="timeline__desc">
+                Gửi mockup thiết kế chi tiết để khách hàng duyệt. Tiếp nhận
+                feedback, tinh chỉnh màu sắc, chính tả và bố cục đến khi hoàn
+                thiện tuyệt đối trước khi xuất file nhà xưởng.
+              </p>
+            </div>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__media">
+              <img
+                src="./assets/images/process/process-03.png"
+                alt="Duyệt mẫu và chỉnh sửa"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+              />
+            </div>
+          </li>
+
+          <li class="timeline__item timeline__item--reverse">
+            <div class="timeline__text">
+              <span class="timeline__num">04</span>
+              <h3 class="timeline__title">IN THỬ NGHIỆM (PROOFING / IN MẪU)</h3>
+              <p class="timeline__desc">
+                Thực hiện in mẫu test (bản proof) trực tiếp trên chất liệu thật
+                để kiểm tra độ chính xác về màu sắc, độ nét của hình ảnh và độ
+                cứng cáp của cấu trúc hộp.
+              </p>
+            </div>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__media">
+              <img
+                src="./assets/images/process/process-04.png"
+                alt="In thử nghiệm"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+              />
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__text">
+              <span class="timeline__num">05</span>
+              <h3 class="timeline__title">SẢN XUẤT HÀNG LOẠT</h3>
+              <p class="timeline__desc">
+                Vận hành hệ thống máy in offset công nghiệp và dây chuyền gia
+                công tự động với công suất lớn, đảm bảo tiến độ và chất lượng
+                đồng đều cho toàn bộ đơn hàng.
+              </p>
+            </div>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__media">
+              <img
+                src="./assets/images/process/process-05.png"
+                alt="Sản xuất hàng loạt"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+              />
+            </div>
+          </li>
+
+          <li class="timeline__item timeline__item--reverse">
+            <div class="timeline__text">
+              <span class="timeline__num">06</span>
+              <h3 class="timeline__title">
+                KIỂM TRA CHẤT LƯỢNG (KCS) &amp; GIA CÔNG SAU IN
+              </h3>
+              <p class="timeline__desc">
+                Thực hiện các công đoạn gia công cao cấp như cán màng, ép kim,
+                dập nổi, bế dán thành phẩm, đồng thời kiểm tra chất lượng (KCS)
+                từng sản phẩm trước khi đóng gói.
+              </p>
+            </div>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__media">
+              <img
+                src="./assets/images/process/process-06.png"
+                alt="Kiểm tra chất lượng KCS"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+              />
+            </div>
+          </li>
+
+          <li class="timeline__item">
+            <div class="timeline__text">
+              <span class="timeline__num">07</span>
+              <h3 class="timeline__title">ĐÓNG GÓI &amp; GIAO HÀNG</h3>
+              <p class="timeline__desc">
+                Đóng gói cẩn thận bằng thùng carton tiêu chuẩn, giao hàng tận
+                nơi nhanh chóng, đúng hẹn và hỗ trợ chính sách bảo hành đổi trả
+                nếu có lỗi từ nhà sản xuất.
+              </p>
+            </div>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__media">
+              <img
+                src="./assets/images/process/process-07.png"
+                alt="Đóng gói và giao hàng"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+              />
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ==================== 7. ĐỐI TÁC & KHÁCH HÀNG (Dùng chung trang chủ) ==================== -->
+      <section class="section section--tinted section--partners" id="doi-tac">
+        <div class="section__head">
+          <h2 class="section__title">ĐỐI TÁC &amp; KHÁCH HÀNG</h2>
+        </div>
+
+        <div class="partners-wall">
+          <div class="marquee-row">
+            <div class="marquee-row__track">
+              <div class="marquee__group">
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>The Coffee House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>NovaLand Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Juno Fashion</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Vinamilk</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Highlands Coffee</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Maison Marou</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Golden Gate Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Cocoon Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Biti's Hunter</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Hưng Thịnh Corp</span
+                >
+              </div>
+              <div class="marquee__group" aria-hidden="true">
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>The Coffee House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>NovaLand Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Juno Fashion</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Vinamilk</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Highlands Coffee</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Maison Marou</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Golden Gate Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Cocoon Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Biti's Hunter</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Hưng Thịnh Corp</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="marquee-row marquee-row--reverse">
+            <div class="marquee-row__track">
+              <div class="marquee__group">
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Phê La</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>PNJ Jewelry</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Katinat Saigon Kafe</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Sun Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Canifa</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Guardian Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Cheese Coffee</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Khang Điền House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>FPT Telecom</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Phúc Long Coffee &amp;
+                  Tea</span
+                >
+              </div>
+              <div class="marquee__group" aria-hidden="true">
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Phê La</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>PNJ Jewelry</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Katinat Saigon Kafe</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Sun Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Canifa</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Guardian Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Cheese Coffee</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Khang Điền House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>FPT Telecom</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Phúc Long Coffee &amp;
+                  Tea</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="marquee-row marquee-row--slow">
+            <div class="marquee-row__track">
+              <div class="marquee__group">
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Đất Xanh Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Gogi House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Yody Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Trung Nguyên Legend</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Nam Long Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Ivy Moda</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Pizza 4P's</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Thế Giới Di Động</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>An Cường Wood</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Manwah Taiwanese
+                  Hotpot</span
+                >
+              </div>
+              <div class="marquee__group" aria-hidden="true">
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Đất Xanh Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Gogi House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Yody Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Trung Nguyên Legend</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Nam Long Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Ivy Moda</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Pizza 4P's</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Thế Giới Di Động</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>An Cường Wood</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Manwah Taiwanese
+                  Hotpot</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 8. CTA CARD (BẮT ĐẦU DỰ ÁN CÙNG ZOT) ==================== -->
+      <section class="section">
+        <div class="about-cta">
+          <div class="about-cta__text">
+            <p class="about-cta__eyebrow">
+              <span class="about-cta__dot"></span>
+              tuigiayzot
+            </p>
+            <h2 class="about-cta__title">BẮT ĐẦU DỰ ÁN CÙNG ZOT</h2>
+            <p class="about-cta__desc">
+              Liên hệ ngay để nhận tư vấn và báo giá
+            </p>
+          </div>
+
+          <div class="about-cta__actions">
+            <a href="./index.html#san-pham" class="about-cta__btn">
+              Xem sản phẩm
+              <svg
+                class="icon icon--arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 12h14M13 6l6 6-6 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a href="#footer" class="about-cta__btn">
+              Nhận tư vấn
+              <svg
+                class="icon icon--arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 12h14M13 6l6 6-6 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER (Dùng chung trang chủ) ==================== -->
+    <footer class="footer" id="footer">
+      <div class="footer__top fix-section">
+        <div class="footer__head">
+          <a
+            href="./index.html"
+            class="footer__logo"
+            aria-label="ZOT Design & Printing"
+          >
+            <img
+              src="./assets/images/logo-zot.png"
+              alt="ZOT Design & Printing"
+              class="footer__logo-img"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.jpg';"
+            />
+          </a>
+
+          <a href="#siteHeader" class="footer__top-btn">
+            Lên đầu trang
+            <svg
+              class="icon icon--arrow-up"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 19V5M6 11l6-6 6 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="footer__grid">
+          <div class="footer__col footer__col--company">
+            <h3 class="footer__company-name">CÔNG TY TNHH TÚI GIẤY ZOT</h3>
+            <ul class="footer__info-list">
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <circle
+                    cx="12"
+                    cy="10"
+                    r="2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                </svg>
+                <span>Địa chỉ: 189A Cô Giang, P Cầu Ông Lãnh TP HCM</span>
+              </li>
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2C10.5 21 3 13.5 3 6a2 2 0 012-2z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <a href="tel:02862798866">Hotline: 028 6279 8866</a>
+              </li>
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="3"
+                    y="5"
+                    width="18"
+                    height="14"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M3 7l9 6 9-6"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <a href="mailto:tuigiayzot@gmail.com"
+                  >Email: tuigiayzot@gmail.com</a
+                >
+              </li>
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="9"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M3 12h18M12 3c2.5 2.7 4 5.8 4 9s-1.5 6.3-4 9c-2.5-2.7-4-5.8-4-9s1.5-6.3 4-9z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                </svg>
+                <a
+                  href="https://www.tuigiayzot.com"
+                  target="_blank"
+                  rel="noopener"
+                  >Website: www.tuigiayzot.com</a
+                >
+              </li>
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="9"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M12 7v5l3 2"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <span>Giờ mở cửa: Thứ Hai - Chủ Nhật , 08:00 - 17:00</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__heading">Sản phẩm</h3>
+            <ul class="footer__links">
+              <li><a href="./index.html#san-pham">Ấn phẩm bao bì</a></li>
+              <li>
+                <a href="./index.html#an-pham-van-phong">Ấn phẩm văn phòng</a>
+              </li>
+              <li>
+                <a href="./index.html#an-pham-su-kien"
+                  >Ấn phẩm Sự Kiện - Quảng Cáo</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <ul class="footer__links">
+              <li><a href="./index.html">Trang chủ</a></li>
+              <li><a href="./about.html">Giới thiệu</a></li>
+              <li><a href="#quy-trinh">Hồ sơ năng lực</a></li>
+              <li><a href="./index.html#blog">Xu hướng thiết kế</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col footer__col--social">
+            <div class="footer__socials">
+              <a href="#facebook" class="social-link" aria-label="Facebook">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="9"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                  <path
+                    d="M13.5 19v-6.5h2.1l.4-2.5h-2.5V8.6c0-.7.3-1.2 1.2-1.2h1.4V5.2c-.3 0-1.1-.1-2-.1-2 0-3.3 1.2-3.3 3.4V10H8.8v2.5h2V19"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a href="#instagram" class="social-link" aria-label="Instagram">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="4"
+                    y="4"
+                    width="16"
+                    height="16"
+                    rx="4.5"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="3.5"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                  <circle cx="17" cy="7" r="1" fill="currentColor" />
+                </svg>
+              </a>
+              <a href="#mail" class="social-link" aria-label="Email">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="3"
+                    y="5"
+                    width="18"
+                    height="14"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  />
+                  <path
+                    d="M3 7l9 6 9-6"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </a>
+              <a href="#tiktok" class="social-link" aria-label="TikTok">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M14 4v9.5a3.5 3.5 0 11-2.5-3.35V7.5a6.5 6.5 0 105.5 6.4V9.3c1.1.8 2.4 1.2 3.8 1.2V7.8c-1.8-.1-3.3-1.4-3.7-3.2L17 4h-3z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+            <p class="footer__social-note">
+              Kết nối với Zot qua các nền tảng trực tuyến để được hỗ trợ nhanh
+              chóng.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__wordmark" aria-hidden="true">tuigiayzot</div>
+        <div class="footer__bottom-bar">
+          <a href="#chinh-sach">Điều khoản &amp; Chính sách</a>
+          <span>Design by MIMA</span>
+          <span>ZOT DESIGN &amp; PRINTING since 2016</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
