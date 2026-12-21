@@ -368,7 +368,7 @@ ul {
   padding-inline: 4px;
   border-radius: var(--radius-pill);
   background-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
   font-size: 10px;
   font-weight: 700;
   line-height: 1;
@@ -601,7 +601,7 @@ ul {
   padding: 12px 32px;
   border-radius: var(--radius-pill);
   background-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
   font-size: 18px;
   font-weight: 600;
   transition: background-color 0.2s ease, transform 0.2s ease;
@@ -712,7 +712,7 @@ ul {
 
 .tab-pill.is-active {
   background-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .view-all {
@@ -787,7 +787,7 @@ ul {
 /* Tooltip tối gọn như Figma */
 .quick-add__tip {
   background-color: #181a1f;
-  color: #ffffff;
+  color: var(--color-bg);
   font-size: 11px;
   font-weight: 500;
   padding: 5px 11px;
@@ -816,7 +816,7 @@ ul {
 
 .quick-add__btn:hover {
   background-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
   border-color: var(--color-navy);
   box-shadow: 0 0 22px rgba(244, 185, 40, 0.6),
     0 6px 14px rgba(19, 43, 87, 0.22);
@@ -857,14 +857,14 @@ ul {
 }
 
 .bookmark-btn:hover {
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   color: var(--color-navy);
   transform: scale(1.06);
 }
 
 .bookmark-btn.is-saved {
   background-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .bookmark-btn.is-saved svg path {
@@ -901,7 +901,7 @@ ul {
 
 .quick-add__tip {
   background-color: var(--color-tooltip);
-  color: #ffffff;
+  color: var(--color-bg);
   font-size: 11px;
   font-weight: 500;
   padding: 4px 10px;
@@ -925,7 +925,7 @@ ul {
 
 .quick-add__btn:hover {
   background-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
   border-color: var(--color-navy);
   transform: scale(1.06);
 }
@@ -987,7 +987,7 @@ ul {
 .solution-card__frame {
   padding: 8px;
   border-radius: var(--radius-lg);
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   border: 1px solid var(--color-border);
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
@@ -1545,7 +1545,7 @@ ul {
   text-align: center;
   padding: clamp(44px, 6vw, 80px) var(--page-pad);
   gap: 10px;
-  color: #ffffff;
+  color: var(--color-bg);
   background: rgba(5, 38, 96, 0.16);
 }
 
@@ -1565,7 +1565,7 @@ ul {
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: -0.02em;
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .cta-banner__subtitle {
@@ -1598,7 +1598,7 @@ ul {
   padding: 11px 14px;
   font-family: inherit;
   font-size: 18px;
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .cta-form__input::placeholder {
@@ -1610,7 +1610,7 @@ ul {
   border: 0;
   border-radius: 8px;
   padding: 11px 22px;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   color: var(--color-navy);
   font-size: 18px;
   font-weight: 600;
@@ -1626,7 +1626,7 @@ ul {
 .cta-banner__feedback {
   min-height: 18px;
   font-size: 13px;
-  color: #ffffff;
+  color: var(--color-bg);
   margin-top: 2px;
 }
 
@@ -1636,11 +1636,11 @@ ul {
 .footer {
   width: 100%;
   background-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .footer__top {
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   color: var(--color-text-secondary);
   padding: clamp(32px, 4vw, 56px) var(--page-pad) clamp(40px, 5.5vw, 84px);
   border-radius: 0 0 clamp(26px, 3.8vw, 54px) clamp(26px, 3.8vw, 54px);
@@ -1684,7 +1684,7 @@ ul {
 .footer__top-btn:hover {
   background-color: var(--color-navy);
   border-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .icon--arrow-up {
@@ -1811,7 +1811,7 @@ ul {
   line-height: 0.92;
   letter-spacing: -0.03em;
   text-transform: lowercase;
-  color: #ffffff;
+  color: var(--color-bg);
   text-align: center;
   white-space: nowrap;
   padding-block: 0.04em 0.1em;
@@ -2181,7 +2181,7 @@ ul {
       transparent 48%
     ),
     linear-gradient(125deg, #2b476e 0%, #445f83 48%, #284266 100%);
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .about-hero__content {
@@ -2206,7 +2206,7 @@ ul {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
 }
 
 .about-hero__title {
@@ -2215,7 +2215,7 @@ ul {
   font-weight: 700;
   line-height: 1.16;
   letter-spacing: -0.02em;
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .about-hero__desc {
@@ -2232,7 +2232,7 @@ ul {
   gap: 10px;
   padding: 10px 20px;
   border-radius: var(--radius-pill);
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   color: var(--color-navy);
   font-size: 13.5px;
   font-weight: 600;
@@ -2267,7 +2267,7 @@ ul {
   margin-top: -27px; /* bằng đúng 1/2 chiều cao để nằm chính giữa biên đáy Hero */
   padding: 13px 40px;
   border-radius: 999px;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   border: 1px solid #e5e7eb; /* viền xám mỏng như ảnh 1 */
   box-shadow: 0 10px 26px rgba(19, 43, 87, 0.08);
   color: var(--color-text-secondary);
@@ -2327,7 +2327,7 @@ ul {
 .story__media {
   border-radius: var(--radius-lg);
   border: 1px solid #d1d5db;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   padding: 16px;
   aspect-ratio: 16 / 10;
   display: flex;
@@ -2377,7 +2377,7 @@ ul {
   background: linear-gradient(
     to bottom,
     rgba(255, 255, 255, 0) 20%,
-    #ffffff 95%
+    var(--color-bg) 95%
   );
   transition: opacity 0.25s ease;
 }
@@ -2436,185 +2436,194 @@ ul {
   color: #374151;
 }
 
-/* 4. ADN làm việc tại ZOT */
+/* =========================================================
+   4. ABOUT: ADN LÀM VIỆC TẠI ZOT
+   ========================================================= */
+
 .fix-section {
   padding-inline: clamp(24px, 6vw, 110px);
 }
 .dna {
-  background-color: #132b57;
-  background-image: radial-gradient(
-      ellipse 60% 50% at 15% 15%,
-      rgba(64, 118, 204, 0.28),
-      transparent 65%
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  overflow: hidden;
+  background: radial-gradient(
+      circle at 42% 38%,
+      rgba(45, 86, 152, 0.32) 0%,
+      rgba(19, 43, 87, 0) 60%
     ),
-    radial-gradient(
-      ellipse 55% 45% at 85% 85%,
-      rgba(28, 72, 148, 0.35),
-      transparent 65%
-    );
+    linear-gradient(180deg, #163360 0%, #11284f 100%);
   color: #ffffff;
+  padding-bottom: 0;
 }
 
-.section__eyebrow--light {
-  color: rgba(255, 255, 255, 0.8);
+.dna__defs {
+  grid-area: 1 / 1;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
 }
 
-.section__title--gold {
-  color: var(--color-gold);
+/* Watermark logo trắng mờ */
+.dna__watermark {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: block;
+  pointer-events: none;
+  filter: brightness(0) invert(1);
+  opacity: 0.04;
 }
 
+.dna__inner {
+  grid-area: 1 / 1;
+  z-index: 1;
+  padding: clamp(28px, 3vw, 42px) var(--page-pad) clamp(34px, 3.4vw, 48px);
+}
+
+.dna__head {
+  margin-bottom: clamp(18px, 2vw, 26px);
+}
+
+.dna__eyebrow {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 6px;
+}
+
+.dna__title {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.2vw, 30px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--color-gold, #f4b928);
+}
+
+/* Lưới 2 cột lệch tầng gọn giống bản mẫu */
 .dna__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px 28px;
-  align-items: start;
+  column-gap: clamp(18px, 2.2vw, 28px);
+  row-gap: clamp(14px, 1.6vw, 20px);
+  padding-bottom: 28px;
 }
 
 .dna-card {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 18px;
-  padding: 24px 28px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  min-height: clamp(112px, 9.2vw, 126px);
   min-width: 0;
-
-  /* 2 góc trên-trái & dưới-phải bo tròn 12px; 2 góc kia vát chéo bằng clip-path */
-  border: 1px solid transparent;
-  border-radius: 12px 0 12px 0;
-  clip-path: polygon(
-    0 0,
-    calc(100% - 22px) 0,
-    100% 22px,
-    100% 100%,
-    22px 100%,
-    0 calc(100% - 22px)
-  );
-
-  /* Lớp 1 (padding-box): nền kính mờ xuyên thấu
-     Lớp 2 (border-box): viền sáng mờ dần từ 2 góc đối diện */
-  background: linear-gradient(
-        135deg,
-        rgba(255, 255, 255, 0.11) 0%,
-        rgba(255, 255, 255, 0.02) 45%,
-        rgba(255, 255, 255, 0.02) 55%,
-        rgba(255, 255, 255, 0.1) 100%
-      )
-      padding-box,
-    linear-gradient(
-        135deg,
-        rgba(255, 255, 255, 0.52) 0%,
-        rgba(255, 255, 255, 0.08) 38%,
-        rgba(255, 255, 255, 0.04) 50%,
-        rgba(255, 255, 255, 0.08) 62%,
-        rgba(255, 255, 255, 0.52) 100%
-      )
-      border-box;
-
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-  transition: transform 0.25s ease, background 0.25s ease;
 }
 
-.dna-card:hover {
-  transform: translateY(-3px);
-  background: linear-gradient(
-        135deg,
-        rgba(255, 255, 255, 0.16) 0%,
-        rgba(255, 255, 255, 0.04) 50%,
-        rgba(244, 185, 40, 0.12) 100%
-      )
-      padding-box,
-    linear-gradient(
-        135deg,
-        rgba(255, 255, 255, 0.72) 0%,
-        rgba(255, 255, 255, 0.12) 42%,
-        rgba(244, 185, 40, 0.55) 100%
-      )
-      border-box;
+/* Đẩy cột phải (thẻ 2 & 4) xuống lệch tầng, khớp với padding-bottom: 28px */
+.dna-card:nth-child(even) {
+  transform: translateY(28px);
 }
 
-.dna-card--offset {
-  margin-top: 26px;
+.dna-card__frame {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.dna-card__content {
+  grid-area: 1 / 1;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 1.6vw, 22px);
+  padding: clamp(16px, 1.5vw, 20px) clamp(20px, 2.2vw, 30px);
 }
 
 .dna-card__icon {
+  width: clamp(50px, 4.2vw, 60px);
+  height: clamp(50px, 4.2vw, 60px);
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: #ffffff;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  flex-shrink: 0;
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background-color: #ffffff;
-  box-shadow: 0 6px 16px rgba(7, 19, 43, 0.2);
+  box-shadow: 0 8px 20px rgba(8, 20, 44, 0.22);
 }
 
-.dna-card__img {
-  width: 30px;
-  height: 30px;
+.dna-card__icon img {
+  width: 52%;
+  height: 52%;
   object-fit: contain;
-}
-
-@media (max-width: 767px) {
-  .dna-card__icon {
-    width: 48px;
-    height: 48px;
-  }
-
-  .dna-card__img {
-    width: 24px;
-    height: 24px;
-  }
 }
 
 .dna-card__body {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
   min-width: 0;
 }
 
 .dna-card__title {
   font-family: var(--font-display);
-  font-size: 16.5px;
-  font-weight: 700;
+  font-size: clamp(14px, 1.15vw, 16px);
+  font-weight: 600;
+  line-height: 1.3;
   letter-spacing: 0.01em;
-  color: var(--color-gold);
+  text-transform: uppercase;
+  color: var(--color-gold, #f4b928);
 }
 
 .dna-card__desc {
-  font-size: 13.5px;
-  line-height: 1.55;
+  font-size: clamp(12px, 0.92vw, 13px);
+  line-height: 1.5;
   color: rgba(255, 255, 255, 0.88);
 }
 
-/* Mobile cho khối ADN */
-@media (max-width: 767px) {
+/* Tablet nhỏ & Mobile */
+@media (max-width: 900px) {
   .dna__grid {
     grid-template-columns: 1fr;
-    gap: 14px;
+    gap: 12px;
+    padding-bottom: 0;
+  }
+
+  .dna-card:nth-child(even) {
+    transform: none;
   }
 
   .dna-card {
-    padding: 18px 16px;
-    gap: 14px;
-    clip-path: polygon(
-      0 0,
-      calc(100% - 16px) 0,
-      100% 16px,
-      100% 100%,
-      16px 100%,
-      0 calc(100% - 16px)
+    min-height: 0;
+    border-radius: 16px;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.08) 0%,
+      rgba(255, 255, 255, 0.01) 48%,
+      rgba(255, 255, 255, 0.06) 100%
     );
+    border: 1px solid rgba(255, 255, 255, 0.24);
   }
 
-  .dna-card--offset {
-    margin-top: 0;
+  .dna-card__frame {
+    display: none;
+  }
+
+  .dna-card__content {
+    padding: 14px 16px;
+    gap: 14px;
   }
 
   .dna-card__icon {
-    width: 48px;
-    height: 48px;
+    width: 46px;
+    height: 46px;
   }
 }
 
@@ -2635,7 +2644,7 @@ ul {
       transparent 60%
     ),
     linear-gradient(180deg, #161412 0%, #241d17 100%);
-  color: #ffffff;
+  color: var(--color-bg);
   text-align: center;
 } /* 5. Khẩu hiệu – Biểu tượng */
 .slogan__hero {
@@ -2643,7 +2652,7 @@ ul {
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: minmax(0, 1fr);
   min-height: clamp(260px, 32vw, 420px);
-  color: #ffffff;
+  color: var(--color-bg);
   text-align: center;
   overflow: hidden;
   background-color: #161412; /* màu dự phòng khi ảnh chưa load */
@@ -2694,7 +2703,7 @@ ul {
   font-size: clamp(16px, 1.9vw, 26px);
   font-weight: 700;
   line-height: 1.35;
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .slogan__quote-mark {
@@ -2705,7 +2714,7 @@ ul {
 .brand-sheet {
   max-width: 980px;
   margin-inline: auto;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   border-radius: 22px;
   padding: clamp(24px, 4vw, 48px);
   box-shadow: 0 12px 32px rgba(19, 43, 87, 0.06);
@@ -2899,7 +2908,7 @@ ul {
   padding: clamp(24px, 3.2vw, 40px) clamp(22px, 3.5vw, 44px);
   border-radius: 20px;
   background: linear-gradient(120deg, #1b3b6b 0%, #163361 55%, #11294f 100%);
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .about-cta__eyebrow {
@@ -2915,14 +2924,14 @@ ul {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
 }
 
 .about-cta__title {
   font-family: var(--font-display);
   font-size: clamp(20px, 2.2vw, 28px);
   font-weight: 700;
-  color: #ffffff;
+  color: var(--color-bg);
   margin-bottom: 4px;
 }
 
@@ -2945,7 +2954,7 @@ ul {
   gap: 8px;
   padding: 10px 20px;
   border-radius: var(--radius-pill);
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   color: var(--color-navy);
   font-size: 13.5px;
   font-weight: 600;
@@ -3344,7 +3353,7 @@ ul {
   background-color: transparent;
   border-bottom: 0;
   box-shadow: none;
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .header__logo-img--white {
@@ -3354,7 +3363,7 @@ ul {
 .header--overlay .header__menu-link,
 .header--overlay .header__account,
 .header--overlay .icon-btn {
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .header--overlay .header__menu-link:hover,
@@ -3366,12 +3375,12 @@ ul {
 
 .header--overlay .cart-badge {
   background-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 /* Giữ màu chữ tối cho menu mobile khi mở */
 .header--overlay .header__drawer {
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   color: var(--color-text);
   border-radius: 12px;
   margin: 0 var(--page-pad) 12px;
@@ -3395,7 +3404,7 @@ ul {
 
 .detail-hero__card {
   width: min(100%, 300px);
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   border-radius: 18px;
   padding: 22px 20px 20px;
   box-shadow: 0 16px 40px rgba(17, 15, 12, 0.22);
@@ -3614,7 +3623,7 @@ ul {
   display: inline-grid;
   grid-template-columns: auto;
   grid-template-rows: auto;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   border: 1.5px solid #e5e7eb;
   border-radius: 10px;
   color: var(--color-text-secondary);
@@ -3643,7 +3652,7 @@ ul {
   height: 18px;
   border-radius: 5px;
   background-color: var(--color-navy);
-  color: #ffffff;
+  color: var(--color-bg);
   transform: translate(35%, -35%);
   opacity: 0;
   transition: opacity 0.2s ease;
@@ -3725,7 +3734,7 @@ ul {
   border-radius: 999px;
   height: 44px;
   padding-inline: 4px;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
 }
 
 .qty-stepper__btn {
@@ -3772,7 +3781,7 @@ ul {
   gap: 8px;
   border: 1px solid var(--color-navy);
   border-radius: 999px;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   color: var(--color-navy);
   font-size: 14px;
   font-weight: 600;
@@ -3850,6 +3859,29 @@ ul {
   color: #374151;
   margin-top: 4px;
 }
+.detail-article.story__expand {
+  text-align: left;
+}
+
+.detail-article .detail-article__body {
+  text-align: left;
+  align-items: flex-start;
+  max-width: none;
+  margin-inline: 0;
+}
+
+.detail-article .detail-article__title,
+.detail-article .detail-article__subtitle,
+.detail-article .detail-article__body p {
+  width: 100%;
+  text-align: left;
+}
+
+.detail-article .story__expand-action {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
 
 .detail-article__fade {
   background: linear-gradient(180deg, rgba(245, 246, 248, 0) 0%, #f5f6f8 90%);
@@ -3906,7 +3938,7 @@ ul {
   border: 1px solid #e5e7eb;
   border-radius: 12px;
   padding: 10px;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   min-width: 0;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -3959,7 +3991,7 @@ ul {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  color: #ffffff;
+  color: var(--color-bg);
 }
 
 .support-banner__left {
@@ -4006,7 +4038,7 @@ ul {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background-color: #ffffff;
+  background-color: var(--color-bg);
   color: var(--color-navy);
   border-radius: 999px;
   padding: 12px 26px;
@@ -4044,7 +4076,7 @@ ul {
   .detail-hero {
     min-height: 0;
     grid-template-rows: auto 240px auto;
-    background-color: #ffffff;
+    background-color: var(--color-bg);
   }
 
   .detail-hero__media {
