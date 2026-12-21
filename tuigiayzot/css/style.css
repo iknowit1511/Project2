@@ -3465,13 +3465,13 @@ ul {
 
 /* 2. Gallery + Cấu hình đặt in */
 .detail-main {
-  padding-top: 38px;
-  padding-bottom: 36px;
+  padding-top: 32px;
+  padding-bottom: 32px;
 }
 
 .detail-main__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   gap: clamp(24px, 3vw, 44px);
   align-items: start;
 }
