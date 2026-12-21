@@ -1,0 +1,3154 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZOT Design &amp; Printing — Trang chủ</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- ==================== HEADER ==================== -->
+    <header class="header" id="siteHeader">
+      <div class="header__inner">
+        <a href="#top" class="header__logo" aria-label="ZOT Design & Printing">
+          <img
+            src="./assets/images/logo-zot.png"
+            alt="ZOT Design & Printing"
+            class="header__logo-img"
+            onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+          />
+        </a>
+
+        <nav class="header__nav" aria-label="Điều hướng chính">
+          <ul class="header__menu">
+            <li class="header__menu-item">
+              <a href="#san-pham" class="header__menu-link">
+                Sản phẩm
+                <svg
+                  class="icon icon--chevron"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 6l4 4 4-4"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#blog" class="header__menu-link">Blog</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#lien-he" class="header__menu-link">Liên hệ</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <button
+            type="button"
+            class="icon-btn header__action--desktop"
+            aria-label="Chọn ngôn ngữ"
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="9"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+              <path
+                d="M3 12h18M12 3c2.5 2.7 4 5.8 4 9s-1.5 6.3-4 9c-2.5-2.7-4-5.8-4-9s1.5-6.3 4-9z"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+            </svg>
+          </button>
+
+          <button type="button" class="icon-btn" aria-label="Tìm kiếm">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                cx="11"
+                cy="11"
+                r="7"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+              <path
+                d="M20 20l-4-4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+
+          <a href="#tai-khoan" class="header__account header__action--desktop">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                cx="12"
+                cy="8"
+                r="4"
+                stroke="currentColor"
+                stroke-width="1.6"
+              />
+              <path
+                d="M4.5 20c1.4-3.5 4.2-5 7.5-5s6.1 1.5 7.5 5"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span>Tài khoản</span>
+          </a>
+
+          <button
+            type="button"
+            class="icon-btn header__action--desktop"
+            aria-label="Yêu thích"
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 20s-7.5-4.4-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3c0 5.6-7.5 10-7.5 10z"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+          <a
+            href="#gio-hang"
+            class="icon-btn icon-btn--cart"
+            aria-label="Giỏ hàng (1 sản phẩm)"
+          >
+            <svg
+              class="icon icon-btn__layer"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M5 9h14l1 11H4L5 9z"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M9 9V7a3 3 0 0 1 6 0v2"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span class="cart-badge icon-btn__layer">1</span>
+          </a>
+
+          <button
+            type="button"
+            class="icon-btn header__toggle"
+            id="menuToggle"
+            aria-label="Mở menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 7h16M4 12h16M4 17h16"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="header__drawer" id="mobileDrawer">
+        <a href="#san-pham" class="header__drawer-link">Sản phẩm</a>
+        <a href="#blog" class="header__drawer-link">Blog</a>
+        <a href="#lien-he" class="header__drawer-link">Liên hệ</a>
+        <div class="header__drawer-divider"></div>
+        <a href="#tai-khoan" class="header__drawer-link">Tài khoản</a>
+        <a href="#yeu-thich" class="header__drawer-link">Yêu thích</a>
+        <button type="button" class="header__drawer-link header__drawer-btn">
+          Ngôn ngữ: Tiếng Việt
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ==================== HERO ==================== -->
+      <section class="hero" aria-label="Banner nổi bật">
+        <div class="hero__grid">
+          <div class="hero__main">
+            <img
+              src="./assets/images/hero-main.png"
+              alt="Happy Vietnamese Women's Day - Best Sellers 20/10"
+              class="hero__img"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+            />
+          </div>
+
+          <div class="hero__side">
+            <div class="hero__side-card">
+              <img
+                src="./assets/images/hero-branch.png"
+                alt="Our new branch is coming soon - Nov 2026"
+                class="hero__img"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+            </div>
+            <div class="hero__side-card">
+              <img
+                src="./assets/images/hero-teachers-day.png"
+                alt="Chào mừng ngày 20-11 Ngày Nhà Giáo Việt Nam"
+                class="hero__img"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Trending Ticker (giữ nguyên) -->
+        <div class="ticker">
+          <div class="ticker__label">
+            <svg
+              class="ticker__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="9"
+                stroke="#132B57"
+                stroke-width="2.5"
+                stroke-dasharray="36 22"
+                stroke-linecap="round"
+              />
+              <circle cx="12" cy="12" r="4" fill="#F4B928" />
+            </svg>
+            <span>ĐANG THỊNH HÀNH</span>
+          </div>
+
+          <div class="ticker__viewport">
+            <div class="ticker__track">
+              <div class="marquee__group">
+                <span class="marquee__item"
+                  ><span class="dot dot--navy"></span>Túi Giấy</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--gold"></span>In PP - Standee</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--navy"></span>Túi Giấy</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--gold"></span>In PP - Standee</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--navy"></span>Túi Giấy</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--gold"></span>In PP - Standee</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--navy"></span>Túi Giấy</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--gold"></span>In PP - Standee</span
+                >
+              </div>
+              <div class="marquee__group" aria-hidden="true">
+                <span class="marquee__item"
+                  ><span class="dot dot--navy"></span>Túi Giấy</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--gold"></span>In PP - Standee</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--navy"></span>Túi Giấy</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--gold"></span>In PP - Standee</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--navy"></span>Túi Giấy</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--gold"></span>In PP - Standee</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--navy"></span>Túi Giấy</span
+                >
+                <span class="marquee__item"
+                  ><span class="dot dot--gold"></span>In PP - Standee</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== DANH MỤC HOT ==================== -->
+      <section class="section" id="danh-muc-hot">
+        <div class="section__head">
+          <p class="section__eyebrow">SẢN PHẨM NỔI BẬT</p>
+          <h2 class="section__title">DANH MỤC HOT</h2>
+        </div>
+
+        <div class="grid-4">
+          <a href="#danh-muc-brochure" class="category-card">
+            <div class="category-card__media">
+              <img
+                src="./assets/images/cat-brochure.png"
+                alt="Brochure & Catalogue"
+                class="category-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+            </div>
+            <h3 class="category-card__title">Brochure &amp; Catalogue</h3>
+          </a>
+
+          <a href="#danh-muc-poster" class="category-card">
+            <div class="category-card__media">
+              <img
+                src="./assets/images/cat-poster.png"
+                alt="Poster & Standee"
+                class="category-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+            </div>
+            <h3 class="category-card__title">Poster &amp; Standee</h3>
+          </a>
+
+          <a href="#danh-muc-voucher" class="category-card">
+            <div class="category-card__media">
+              <img
+                src="./assets/images/cat-voucher.png"
+                alt="Voucher & Thiệp"
+                class="category-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+            </div>
+            <h3 class="category-card__title">Voucher &amp; Thiệp</h3>
+          </a>
+
+          <a href="#danh-muc-tranh" class="category-card">
+            <div class="category-card__media">
+              <img
+                src="./assets/images/cat-tranh-decal.png"
+                alt="In Tranh & Decal"
+                class="category-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+            </div>
+            <h3 class="category-card__title">In Tranh &amp; Decal</h3>
+          </a>
+        </div>
+      </section>
+
+      <!-- ==================== ẤN PHẨM BAO BÌ ==================== -->
+      <section class="section" id="san-pham">
+        <div class="section__head">
+          <p class="section__eyebrow">SẢN PHẨM</p>
+          <h2 class="section__title">ẤN PHẨM BAO BÌ</h2>
+        </div>
+
+        <div class="toolbar">
+          <div
+            class="tabs"
+            role="tablist"
+            aria-label="Phân loại ấn phẩm bao bì"
+          >
+            <button
+              type="button"
+              class="tab-pill is-active"
+              role="tab"
+              aria-selected="true"
+            >
+              Hộp giấy
+            </button>
+            <button
+              type="button"
+              class="tab-pill"
+              role="tab"
+              aria-selected="false"
+            >
+              Túi giấy
+            </button>
+            <button
+              type="button"
+              class="tab-pill"
+              role="tab"
+              aria-selected="false"
+            >
+              Hộp Carton Sóng
+            </button>
+            <button
+              type="button"
+              class="tab-pill"
+              role="tab"
+              aria-selected="false"
+            >
+              Hộp cứng cao cấp
+            </button>
+          </div>
+
+          <a href="#tat-ca-bao-bi" class="view-all">
+            <span>Xem tất cả</span>
+            <svg
+              class="icon icon--arrow"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 8h10M9 4l4 4-4 4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="grid-4 grid-4--products">
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/pkg/pkg-1.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-bao-bi-1">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/pkg/pkg-2.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-bao-bi-2">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/pkg/pkg-3.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-bao-bi-3">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/pkg/pkg-4.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-bao-bi-4">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/pkg/pkg-5.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-bao-bi-5">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/pkg/pkg-6.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-bao-bi-6">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/pkg/pkg-7.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-bao-bi-7">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/pkg/pkg-8.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-bao-bi-8">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== ẤN PHẨM VĂN PHÒNG ==================== -->
+      <section class="section" id="an-pham-van-phong">
+        <div class="section__head">
+          <p class="section__eyebrow">SẢN PHẨM</p>
+          <h2 class="section__title">ẤN PHẨM VĂN PHÒNG</h2>
+        </div>
+
+        <div class="toolbar">
+          <div
+            class="tabs"
+            role="tablist"
+            aria-label="Phân loại ấn phẩm văn phòng"
+          >
+            <button
+              type="button"
+              class="tab-pill is-active"
+              role="tab"
+              aria-selected="true"
+            >
+              Catalogue
+            </button>
+            <button
+              type="button"
+              class="tab-pill"
+              role="tab"
+              aria-selected="false"
+            >
+              Danh thiếp
+            </button>
+            <button
+              type="button"
+              class="tab-pill"
+              role="tab"
+              aria-selected="false"
+            >
+              Bao thư
+            </button>
+            <button
+              type="button"
+              class="tab-pill"
+              role="tab"
+              aria-selected="false"
+            >
+              Bìa hồ sơ
+            </button>
+          </div>
+
+          <a href="#tat-ca-van-phong" class="view-all">
+            <span>Xem tất cả</span>
+            <svg
+              class="icon icon--arrow"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 8h10M9 4l4 4-4 4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="grid-4 grid-4--products">
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/office/office-1.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-vp-1">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/office/office-2.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-vp-2">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/office/office-3.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-vp-3">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/office/office-4.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-vp-4">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/office/office-5.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-vp-5">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/office/office-6.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-vp-6">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/office/office-7.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-vp-7">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/office/office-8.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-vp-8">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== ẤN PHẨM SỰ KIỆN - QUẢNG CÁO ==================== -->
+      <section class="section" id="an-pham-su-kien">
+        <div class="section__head">
+          <p class="section__eyebrow">SẢN PHẨM</p>
+          <h2 class="section__title">ẤN PHẨM SỰ KIỆN – QUẢNG CÁO</h2>
+        </div>
+
+        <div class="toolbar">
+          <div
+            class="tabs"
+            role="tablist"
+            aria-label="Phân loại ấn phẩm sự kiện - quảng cáo"
+          >
+            <button
+              type="button"
+              class="tab-pill is-active"
+              role="tab"
+              aria-selected="true"
+            >
+              Hộp giấy
+            </button>
+            <button
+              type="button"
+              class="tab-pill"
+              role="tab"
+              aria-selected="false"
+            >
+              Túi giấy
+            </button>
+            <button
+              type="button"
+              class="tab-pill"
+              role="tab"
+              aria-selected="false"
+            >
+              Hộp Carton Sóng
+            </button>
+            <button
+              type="button"
+              class="tab-pill"
+              role="tab"
+              aria-selected="false"
+            >
+              Hộp cứng cao cấp
+            </button>
+          </div>
+
+          <a href="#tat-ca-su-kien" class="view-all">
+            <span>Xem tất cả</span>
+            <svg
+              class="icon icon--arrow"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 8h10M9 4l4 4-4 4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="grid-4 grid-4--products">
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/event/event-1.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-sk-1">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/event/event-2.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-sk-2">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/event/event-3.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-sk-3">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/event/event-4.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-sk-4">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/event/event-5.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-sk-5">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/event/event-6.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-sk-6">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/event/event-7.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-sk-7">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-card__media">
+              <img
+                src="./assets/images/event/event-8.png"
+                alt="Brochure Gấp 3 Cán Màng Mờ"
+                class="product-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn product-card__bookmark"
+                aria-label="Lưu sản phẩm"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <div class="product-card__quick-add">
+                <span class="quick-add__tip">Thêm vào giỏ hàng</span>
+                <button
+                  type="button"
+                  class="quick-add__btn"
+                  aria-label="Thêm vào giỏ hàng"
+                >
+                  <svg
+                    class="icon icon--sm"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M5 9h14l1 11H4L5 9z"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 9V7a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__cat">BROCHURE</span>
+              <div class="product-card__row">
+                <h3 class="product-card__title">
+                  <a href="#sp-sk-8">Brochure Gấp 3 Cán Màng Mờ</a>
+                </h3>
+                <span class="product-card__price">120.500<sup>đ</sup></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== TOP SẢN PHẨM BÁN CHẠY ==================== -->
+      <section class="section section--tinted" id="top-ban-chay">
+        <div class="section__head">
+          <p class="section__eyebrow">GIẢI PHÁP</p>
+          <h2 class="section__title">TOP SẢN PHẨM BÁN CHẠY</h2>
+        </div>
+
+        <div class="grid-4">
+          <a href="#giai-phap-thoi-trang" class="solution-card">
+            <div class="solution-card__frame">
+              <div class="solution-card__media">
+                <img
+                  src="./assets/images/sol/sol-fashion.png"
+                  alt="Thời Trang & Giày Dép"
+                  class="solution-card__img"
+                  loading="lazy"
+                  onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+                />
+              </div>
+            </div>
+            <h3 class="solution-card__title">Thời Trang &amp; Giày Dép</h3>
+          </a>
+
+          <a href="#giai-phap-my-pham" class="solution-card">
+            <div class="solution-card__frame">
+              <div class="solution-card__media">
+                <img
+                  src="./assets/images/sol/sol-cosmetics.png"
+                  alt="Mỹ Phẩm & Spa"
+                  class="solution-card__img"
+                  loading="lazy"
+                  onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+                />
+              </div>
+            </div>
+            <h3 class="solution-card__title">Mỹ Phẩm &amp; Spa</h3>
+          </a>
+
+          <a href="#giai-phap-fnb" class="solution-card">
+            <div class="solution-card__frame">
+              <div class="solution-card__media">
+                <img
+                  src="./assets/images/sol/sol-bakery.png"
+                  alt="Bánh & Cà Phê"
+                  class="solution-card__img"
+                  loading="lazy"
+                  onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+                />
+              </div>
+            </div>
+            <h3 class="solution-card__title">Bánh &amp; Cà Phê</h3>
+          </a>
+
+          <a href="#giai-phap-qua-tang" class="solution-card">
+            <div class="solution-card__frame">
+              <div class="solution-card__media">
+                <img
+                  src="./assets/images/sol/sol-gift.png"
+                  alt="Quà Tặng & Sự Kiện"
+                  class="solution-card__img"
+                  loading="lazy"
+                  onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+                />
+              </div>
+            </div>
+            <h3 class="solution-card__title">Quà Tặng &amp; Sự Kiện</h3>
+          </a>
+        </div>
+      </section>
+
+      <!-- ==================== TÌM KIẾM NHIỀU NHẤT ==================== -->
+      <section class="section" id="tim-kiem-nhieu-nhat">
+        <div class="section__head">
+          <p class="section__eyebrow">GIẢI PHÁP</p>
+          <h2 class="section__title">TÌM KIẾM NHIỀU NHẤT</h2>
+        </div>
+
+        <div class="grid-6">
+          <a href="#tk-eflute" class="search-tile">
+            <img
+              src="./assets/images/search/search-eflute.png"
+              alt="e-flute carton box"
+              class="search-tile__img"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+            />
+          </a>
+          <a href="#tk-canvas" class="search-tile">
+            <img
+              src="./assets/images/search/search-canvas.png"
+              alt="canvas printing"
+              class="search-tile__img"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+            />
+          </a>
+          <a href="#tk-namecard" class="search-tile">
+            <img
+              src="./assets/images/search/search-namecard.png"
+              alt="name card"
+              class="search-tile__img"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+            />
+          </a>
+          <a href="#tk-label" class="search-tile">
+            <img
+              src="./assets/images/search/search-label.png"
+              alt="label / decal"
+              class="search-tile__img"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+            />
+          </a>
+          <a href="#tk-envelope" class="search-tile">
+            <img
+              src="./assets/images/search/search-envelope.png"
+              alt="red envelope"
+              class="search-tile__img"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+            />
+          </a>
+          <a href="#tk-calendar" class="search-tile">
+            <img
+              src="./assets/images/search/search-calendar.png"
+              alt="calendar"
+              class="search-tile__img"
+              loading="lazy"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+            />
+          </a>
+        </div>
+      </section>
+
+      <!-- ==================== ĐỐI TÁC & KHÁCH HÀNG ==================== -->
+      <section class="section section--tinted section--partners" id="doi-tac">
+        <div class="section__head">
+          <h2 class="section__title">ĐỐI TÁC &amp; KHÁCH HÀNG</h2>
+        </div>
+
+        <div class="partners-wall">
+          <div class="marquee-row">
+            <div class="marquee-row__track">
+              <div class="marquee__group">
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>The Coffee House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>NovaLand Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Juno Fashion</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Vinamilk</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Highlands Coffee</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Maison Marou</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Golden Gate Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Cocoon Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Biti's Hunter</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Hưng Thịnh Corp</span
+                >
+              </div>
+              <div class="marquee__group" aria-hidden="true">
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>The Coffee House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>NovaLand Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Juno Fashion</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Vinamilk</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Highlands Coffee</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Maison Marou</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Golden Gate Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Cocoon Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Biti's Hunter</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Hưng Thịnh Corp</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="marquee-row marquee-row--reverse">
+            <div class="marquee-row__track">
+              <div class="marquee__group">
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Phê La</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>PNJ Jewelry</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Katinat Saigon Kafe</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Sun Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Canifa</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Guardian Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Cheese Coffee</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Khang Điền House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>FPT Telecom</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Phúc Long Coffee &amp;
+                  Tea</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Zeit</span
+                >
+              </div>
+              <div class="marquee__group" aria-hidden="true">
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Phê La</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>PNJ Jewelry</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Katinat Saigon Kafe</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Sun Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Canifa</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Guardian Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Cheese Coffee</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Khang Điền House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>FPT Telecom</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Phúc Long Coffee &amp;
+                  Tea</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Zeit</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="marquee-row marquee-row--slow">
+            <div class="marquee-row__track">
+              <div class="marquee__group">
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Đất Xanh Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Gogi House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Yody Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Trung Nguyên Legend</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Nam Long Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Ivy Moda</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Pizza 4P's</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Thế Giới Di Động</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>An Cường Wood</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Manwah Taiwanese
+                  Hotpot</span
+                >
+              </div>
+              <div class="marquee__group" aria-hidden="true">
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Đất Xanh Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Gogi House</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Yody Vietnam</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Trung Nguyên Legend</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Nam Long Group</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Ivy Moda</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>Pizza 4P's</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Thế Giới Di Động</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--navy"></span>An Cường Wood</span
+                >
+                <span class="partner-item"
+                  ><span class="dot dot--gold"></span>Manwah Taiwanese
+                  Hotpot</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CHUYỆN NHÀ ZOT (BLOG) ==================== -->
+      <section class="section" id="blog">
+        <div class="section__head">
+          <p class="section__eyebrow">BLOG</p>
+          <h2 class="section__title">CHUYỆN NHÀ ZOT</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="blog-card">
+            <div class="blog-card__media">
+              <img
+                src="./assets/images/blog/blog-1.png"
+                alt="Phân Biệt Giấy Kraft, Couche Và Ivory Khi In Túi Giấy"
+                class="blog-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn blog-card__bookmark"
+                aria-label="Lưu bài viết"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta">
+                <span class="blog-card__tag">Kiến thức bao bì</span>
+                <span class="blog-card__sep">•</span>
+                <time datetime="2026-11-15">15.11.2026</time>
+              </p>
+              <h3 class="blog-card__title">
+                <a href="#blog-1"
+                  >Phân Biệt Giấy Kraft, Couche Và Ivory Khi In Túi Giấy</a
+                >
+              </h3>
+              <p class="blog-card__excerpt">
+                Hiểu rõ định lượng (GSM), độ bền chịu lực và khả năng bám mực
+                của từng loại giấy giúp doanh nghiệp tối ưu chi phí in ấn mà vẫn
+                giữ được sự sang trọng.
+              </p>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card__media">
+              <img
+                src="./assets/images/blog/blog-2.png"
+                alt="5 Kỹ Thuật Gia Công Giúp Túi Giấy Của Bạn Đẳng Cấp Hơn"
+                class="blog-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn blog-card__bookmark"
+                aria-label="Lưu bài viết"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta">
+                <span class="blog-card__tag">Kỹ thuật gia công</span>
+                <span class="blog-card__sep">•</span>
+                <time datetime="2026-11-10">10.11.2026</time>
+              </p>
+              <h3 class="blog-card__title">
+                <a href="#blog-2"
+                  >5 Kỹ Thuật Gia Công Giúp Túi Giấy Của Bạn Đẳng Cấp Hơn</a
+                >
+              </h3>
+              <p class="blog-card__excerpt">
+                Từ ép kim nhũ vàng, dập nổi logo đến phủ UV định hình và cán
+                màng mờ – bí quyết tạo điểm nhấn thị giác ngay từ cái nhìn đầu
+                tiên.
+              </p>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <div class="blog-card__media">
+              <img
+                src="./assets/images/blog/blog-3.png"
+                alt="Bao Bì Giấy Bền Vững: Giải Pháp Thay Thế Túi Nilon Cho F&B"
+                class="blog-card__img"
+                loading="lazy"
+                onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+              />
+              <button
+                type="button"
+                class="bookmark-btn blog-card__bookmark"
+                aria-label="Lưu bài viết"
+              >
+                <svg
+                  class="icon icon--sm"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 4h12v16l-6-4-6 4V4z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="blog-card__body">
+              <p class="blog-card__meta">
+                <span class="blog-card__tag">Xu hướng xanh</span>
+                <span class="blog-card__sep">•</span>
+                <time datetime="2026-11-02">02.11.2026</time>
+              </p>
+              <h3 class="blog-card__title">
+                <a href="#blog-3"
+                  >Bao Bì Giấy Bền Vững: Giải Pháp Thay Thế Túi Nilon Cho
+                  F&amp;B</a
+                >
+              </h3>
+              <p class="blog-card__excerpt">
+                Xu hướng tiêu dùng xanh đang thay đổi cách đóng gói của các
+                thương hiệu. Cùng Nhà Zot khám phá quy trình sản xuất túi giấy
+                thân thiện môi trường.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section__footer">
+          <a href="#tat-ca-bai-viet" class="btn-primary">Xem tất cả bài viết</a>
+        </div>
+      </section>
+
+      <!-- ==================== CTA BÁO GIÁ ==================== -->
+      <section class="cta-banner" id="lien-he" aria-labelledby="ctaHeading">
+        <img
+          src="./assets/images/cta-bg.png"
+          alt=""
+          class="cta-banner__bg"
+          aria-hidden="true"
+          loading="lazy"
+          onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+        />
+
+        <div class="cta-banner__content">
+          <div class="cta-banner__mark" aria-hidden="true">
+            <svg viewBox="0 0 100 100" fill="none" class="cta-banner__emblem">
+              <path
+                d="M23 26C11 43 13 69 30 82C48 95 75 91 87 72C94 61 95 47 90 36C89 56 76 72 56 74C38 76 23 62 23 44C23 37 24 31 23 26Z"
+                fill="#FFFFFF"
+              />
+              <circle cx="66" cy="24" r="10.5" fill="#F4B928" />
+              <path
+                d="M40 31C46 28 53 31 54 39C55 48 51 56 44 62C42 54 41 44 40 31Z"
+                fill="#F4B928"
+              />
+              <path
+                d="M56 59C64 56 72 48 75 37C81 44 79 59 69 65C64 68 58 66 56 59Z"
+                fill="#F4B928"
+              />
+            </svg>
+          </div>
+
+          <h2 class="cta-banner__title" id="ctaHeading">
+            Bạn có nhu cầu in ấn?
+          </h2>
+          <p class="cta-banner__subtitle">
+            Liên hệ ngay để được báo giá sớm nhất
+          </p>
+
+          <form
+            class="cta-form"
+            id="quoteForm"
+            action="#"
+            method="post"
+            novalidate
+          >
+            <input
+              type="tel"
+              id="quotePhone"
+              name="phone"
+              class="cta-form__input"
+              placeholder="Số điện thoại của bạn"
+              aria-label="Số điện thoại của bạn"
+              autocomplete="tel"
+              required
+            />
+            <button type="submit" class="cta-form__btn">Nhận báo giá</button>
+          </form>
+          <p
+            class="cta-banner__feedback"
+            id="quoteFeedback"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__head">
+          <a
+            href="#top"
+            class="footer__logo"
+            aria-label="ZOT Design & Printing"
+          >
+            <img
+              src="./assets/images/logo-zot.png"
+              alt="ZOT Design & Printing"
+              class="footer__logo-img"
+              onerror="this.onerror=null; this.src='./assets/images/default-image.png';"
+            />
+          </a>
+
+          <a href="#top" class="footer__top-btn">
+            <span>Lên đầu trang</span>
+            <svg
+              class="icon icon--arrow-up"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M8 13V3M4 7l4-4 4 4"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+
+        <div class="footer__grid">
+          <!-- Cột 1: Thông tin công ty -->
+          <div class="footer__col footer__col--company">
+            <h3 class="footer__company-name">CÔNG TY TNHH TÚI GIẤY ZOT</h3>
+
+            <ul class="footer__info-list">
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                  <circle
+                    cx="12"
+                    cy="9.5"
+                    r="2.5"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                </svg>
+                <span>Địa chỉ: 189A Cô Giang, P Cầu Ông Lãnh TP HCM</span>
+              </li>
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2C10.8 21 3 13.2 3 6a2 2 0 0 1 2-2z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <a href="tel:02862798666">Hotline: 028 6279 8666</a>
+              </li>
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="3"
+                    y="5"
+                    width="18"
+                    height="14"
+                    rx="2"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M3.5 6.5l8.5 6.5 8.5-6.5"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <a href="mailto:tuigiayzot@gmail.com"
+                  >Email: tuigiayzot@gmail.com</a
+                >
+              </li>
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="9"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M3 12h18M12 3c2.5 2.7 4 5.8 4 9s-1.5 6.3-4 9c-2.5-2.7-4-5.8-4-9s1.5-6.3 4-9z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                </svg>
+                <a
+                  href="https://www.tuigiayzot.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Website: www.tuigiayzot.com</a
+                >
+              </li>
+              <li class="footer__info-item">
+                <svg
+                  class="icon icon--sm footer__info-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="9"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M12 7v5l3 2"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>Giờ mở cửa: Thứ Hai - Chủ Nhật, 08:00 - 17:00</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Cột 2: Sản phẩm -->
+          <div class="footer__col">
+            <h4 class="footer__heading">Sản phẩm</h4>
+            <ul class="footer__links">
+              <li><a href="#san-pham">Ấn phẩm bao bì</a></li>
+              <li><a href="#an-pham-van-phong">Ấn phẩm văn phòng</a></li>
+              <li>
+                <a href="#an-pham-su-kien">Ấn phẩm Sự Kiện - Quảng Cáo</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Cột 3: Liên kết nhanh -->
+          <div class="footer__col">
+            <ul class="footer__links footer__links--plain">
+              <li><a href="#top">Trang chủ</a></li>
+              <li><a href="#gioi-thieu">Giới thiệu</a></li>
+              <li><a href="#ho-so-nang-luc">Hồ sơ năng lực</a></li>
+              <li><a href="#blog">Xu hướng thiết kế</a></li>
+            </ul>
+          </div>
+
+          <!-- Cột 4: Mạng xã hội -->
+          <div class="footer__col footer__col--social">
+            <div class="footer__socials">
+              <a href="#facebook" class="social-link" aria-label="Facebook">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="9.5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <path
+                    d="M13.5 17.5v-5h1.7l.3-2h-2V9.3c0-.6.2-1 1-1h1V6.5h-1.6c-1.7 0-2.6 1-2.6 2.6v1.4H9.6v2h1.7v5h2.2z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </a>
+              <a href="#instagram" class="social-link" aria-label="Instagram">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="3.5"
+                    y="3.5"
+                    width="17"
+                    height="17"
+                    rx="4.5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="3.8"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <circle cx="17" cy="7" r="1" fill="currentColor" />
+                </svg>
+              </a>
+              <a href="#threads" class="social-link" aria-label="Threads">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M16.2 11.4c-.2-2.6-1.7-4.4-4.2-4.4-1.8 0-3.1.8-3.8 2.2M12.2 16.9c-2.5 0-4.2-1.2-4.2-3.3 0-1.6 1.2-2.8 3.2-2.8 2.1 0 3.7 1.1 3.7 3 0 2.5-1.5 3.1-2.7 3.1zM19.5 12c0 4.5-3.1 8-7.5 8s-7.5-3.4-7.5-8 3.1-8 7.5-8c2.6 0 4.8 1 6.1 2.7"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </a>
+              <a
+                href="mailto:tuigiayzot@gmail.com"
+                class="social-link"
+                aria-label="Email"
+              >
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="3"
+                    y="5"
+                    width="18"
+                    height="14"
+                    rx="2.5"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                  <path
+                    d="M3.5 7l8.5 6 8.5-6"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a href="#zalo" class="social-link" aria-label="Zalo">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 3.5c-4.7 0-8.5 3.3-8.5 7.4 0 2.3 1.2 4.3 3.1 5.7L5.8 20l3.7-1.7c.8.2 1.6.3 2.5.3 4.7 0 8.5-3.3 8.5-7.7S16.7 3.5 12 3.5z"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                  <text
+                    x="12"
+                    y="13"
+                    text-anchor="middle"
+                    font-size="6.4"
+                    font-weight="700"
+                    font-family="sans-serif"
+                    fill="currentColor"
+                  >
+                    Zalo
+                  </text>
+                </svg>
+              </a>
+              <a href="#tiktok" class="social-link" aria-label="TikTok">
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M14.2 4.5v10.2a3.3 3.3 0 1 1-2.5-3.2M14.2 4.5c.4 2.1 2 3.8 4.2 4"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
+            <p class="footer__social-note">
+              Kết nối với Zot qua các nền tảng trực tuyến để được hỗ trợ nhanh
+              chóng.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__wordmark" aria-hidden="true">tuigiayzot</p>
+
+        <div class="footer__bottom-bar">
+          <a href="#dieu-khoan">Điều khoản &amp; Chính sách</a>
+          <span>Design by MIMA</span>
+          <span>ZOT DESIGN &amp; PRINTING since 2016</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
